@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeetCode Auto Sync</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <img src="../assets/icons/icon48.png" alt="Logo" id="logo-img" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmE1MDAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTAgMTNsLTYgNiIvPjxwYXRoIGQ9Ik0yMCAxMGwtNiA2Ii8+PHBhdGggZD0iTTE0IDRsLTYgNiIvPjwvc3ZnPg=='">
+        <h1>LeetCode Sync</h1>
+      </div>
+      <button id="settings-btn" title="Settings">⚙️</button>
+    </header>
+
+    <div class="card">
+      <div class="status-row">
+        <span>Enable Sync:</span>
+        <label class="switch">
+          <input type="checkbox" id="sync-toggle" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div class="status-row">
+        <span>GitHub Auth:</span>
+        <span id="auth-status" class="badge error">Not Connected</span>
+      </div>
+      <div class="status-row">
+        <span>Target Repo:</span>
+        <span id="repo-name" class="value">Not set</span>
+      </div>
+      <div class="status-row">
+        <span>Branch:</span>
+        <span id="branch-name" class="value">Not set</span>
+      </div>
+    </div>
+
+    <div class="card stats-card">
+      <h3>Sync Stats</h3>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-value" id="stat-total">0</span>
+          <span class="stat-label">Total</span>
+        </div>
+        <div class="stat-box easy">
+          <span class="stat-value" id="stat-easy">0</span>
+          <span class="stat-label">Easy</span>
+        </div>
+        <div class="stat-box medium">
+          <span class="stat-value" id="stat-medium">0</span>
+          <span class="stat-label">Medium</span>
+        </div>
+        <div class="stat-box hard">
+          <span class="stat-value" id="stat-hard">0</span>
+          <span class="stat-label">Hard</span>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <button id="view-github-btn" class="btn primary">View GitHub Repo</button>
+    </footer>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
